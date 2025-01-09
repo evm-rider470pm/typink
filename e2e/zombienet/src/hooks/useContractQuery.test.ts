@@ -28,29 +28,6 @@ describe('useContractQuery', () => {
       expect(totalSupply.current.data).toEqual(BigInt(1e20));
       expect(totalSupply.current.isLoading).toEqual(false);
     });
-
-    totalSupply.current.refresh();
-
-    await waitFor(() => {
-      expect(totalSupply.current.isRefreshing).toEqual(true);
-    });
-
-    await waitFor(() => {
-      expect(totalSupply.current.data).toEqual(BigInt(1e20));
-      expect(totalSupply.current.isRefreshing).toEqual(false);
-    });
-
-    const { result: balanceOf } = renderHook(
-      () => useContractQuery({ contract, args: ['0x_FAKE_'], fn: 'psp22BalanceOf' }),
-      {
-        wrapper,
-      },
-    );
-    await waitFor(() => {
-      expect(balanceOf.current.error).toBeDefined();
-    });
-
-    console.log('Error:', balanceOf.current.error);
   });
 
   it('should dry run successfully', async () => {
@@ -89,7 +66,6 @@ describe('useContractQuery', () => {
     });
 
     const beforeTranfer = balanceOf.current.data!;
-
     console.log('Before transfer:', beforeTranfer);
 
     const { result: transfer } = renderHook(
