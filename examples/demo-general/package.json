@@ -19,7 +19,7 @@
     "dedot": "^0.18.3",
     "framer-motion": "^10.18.0",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1",
+    "react-dom": "^19.2.0",
     "react-hot-toast": "^2.6.0",
     "react-toastify": "^10.0.6",
     "react-use": "^17.6.0",
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@dedot/chaintypes": "^0.161.0",
     "@types/react": "^19.1.1",
-    "@types/react-dom": "^19.1.1",
+    "@types/react-dom": "^19.2.2",
     "@typescript-eslint/eslint-plugin": "^8.44.0",
     "@typescript-eslint/parser": "^8.44.0",
     "@vitejs/plugin-react": "^4.3.4",
