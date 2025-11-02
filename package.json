@@ -34,7 +34,7 @@
     "prettier-plugin-organize-imports": "^4.2.0",
     "tsc-esm-fix": "^2.20.27",
     "tsx": "^4.20.5",
-    "typescript": "^5.9.2",
+    "typescript": "^5.9.3",
     "vitest": "^3.2.4"
   },
   "engines": {
